@@ -1,5 +1,19 @@
 const mongoose = require("mongoose");
 
+const reviewSchema = new mongoose.Schema(
+  {
+    user: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: "User",
+      required: true,
+    },
+    rating: { type: Number, min: 1, max: 5, required: true },
+    comment: { type: String, trim: true, required: true },
+    isHidden: { type: Boolean, default: false },
+  },
+  { timestamps: true },
+);
+
 const recipeSchema = new mongoose.Schema(
   {
     title: { type: String, required: true },
@@ -14,7 +28,9 @@ const recipeSchema = new mongoose.Schema(
     steps: [{ type: String, required: true }],
     image: { type: String },
     rating: { type: Number, default: 5.0 },
+    averageRating: { type: Number, default: 5.0 },
     reviewsCount: { type: Number, default: 0 },
+    reviews: [reviewSchema],
     author: {
       type: mongoose.Schema.Types.ObjectId,
       ref: "User",
