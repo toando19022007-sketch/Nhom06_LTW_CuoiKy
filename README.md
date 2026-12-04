@@ -1,10 +1,10 @@
 # React + Vite
 # Sổ Tay Nấu Ăn
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Mẫu này cung cấp thiết lập tối giản để chạy React trong Vite, bao gồm tính năng HMR và một số quy tắc ESLint.
 Ứng dụng gồm frontend React/Vite và backend Express/MongoDB.
 
-Currently, two official plugins are available:
+Hiện tại, có hai plugin chính thức:
 ## Yêu cầu
 
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
@@ -15,17 +15,17 @@ Currently, two official plugins are available:
 ## React Compiler
 ## Cài đặt và chạy
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+React Compiler không được bật trên mẫu này do ảnh hưởng của nó đến hiệu suất phát triển và xây dựng ứng dụng. Để thêm tính năng này, hãy xem [this documentation](https://react.dev/learn/react-compiler/installation).
 1. Cấu hình backend: tạo file `server/.env` với nội dung dành cho môi trường phát triển:
 
-## Expanding the ESLint configuration
+## Mở rộng cấu hình ESLint
    ```env
    PORT=5000
    MONGO_URI=mongodb://127.0.0.1:27017/so_tay_nau_an
    JWT_SECRET=local-development-secret
    ```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Nếu bạn đang phát triển một ứng dụng thực tế (production application), chúng tôi khuyến nghị sử dụng TypeScript cùng với các quy tắc kiểm tra mã (lint rules) có nhận biết kiểu dữ liệu. Hãy xem mẫu [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) để biết thông tin về cách tích hợp TypeScript và [`typescript-eslint`](https://typescript-eslint.io) vào dự án của bạn. 
 2. Mở terminal tại thư mục `server`, cài dependencies và khởi động API:
 
    ```powershell
